@@ -1,20 +1,20 @@
 {
-  "name": "clayers",
-  "package": "clayers",
-  "version": "1.0.0",
-  "title": "مكتبة clayers — مكتبة clayers للغة APL للغة APL",
-  "description": "مكتبة clayers للغة APL. كلمات عربية للغة APL تلف حزمة clayers.",
-  "entry": "clayers_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clayers"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clayers"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clayers"
+ "name": "clayers",
+ "package": "clayers",
+ "version": "1.0.0",
+ "title": "مكتبة clayers للغة APL",
+ "description": "مكتبة clayers للغة APL. كلمات عربية للغة APL تلف حزمة clayers.",
+ "entry": "clayers_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clayers"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clayers"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clayers"
 }
